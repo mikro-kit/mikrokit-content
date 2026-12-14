@@ -1,0 +1,57 @@
+---
+title: Luxus/ Liebe
+subtitle: Stückentwicklung
+ref: pr-amour
+magali_regie: true
+image-url: https://images.ctfassets.net/mhi86m0yrn9x/3qiTBhXWczvttvdKd1H2Ka/75704a041ffe0190e388e479b2cb1899/amourluxe.jpg
+quote: Hat die Liebe das Potential zur Utopie?
+speaker: Luxus/Liebe
+year: 2017
+location: Théâtre de Vidy, Lausanne
+# --- Umbau 2026-12 (Lena): Datenmodell fuer Filter-/Hero-Funktion ---
+# language: Sprachfassung DIESER Seite (de/fr) -- nicht die Buehnensprache.
+language: de
+# status: Zeitachse fuer den Filter. PLATZHALTER -- echte Zuordnung
+#   (past/current/upcoming) traegt Sadek/Magali spaeter nach.
+status: past # PLATZHALTER (aus Jahr 2017 abgeleitet)
+# scope: production | coproduction. Wo im Text eindeutig "Koproduktion"
+#   stand, als coproduction gesetzt, sonst production (PLATZHALTER).
+scope: production # PLATZHALTER-Default
+# hero: Hero-Diashow wird zentral ueber _data/hero.yml gepflegt (siehe dort).
+
+---
+
+Liebe, Zuneigung, Zugehörigkeit, der Traum von einem Ort für die gemeinsame Zukunft, für eine gemeinsame Geschichte. Morscher Boden, der jederzeit unter den Füßen wegzubrechen droht, wenn eine Beziehung die engen Grenzen des Nationalstaats überschreitet.
+
+Luxus/Liebe führt den Zuschauer mitten hinein in die Wirren der Liebe, nach der sich jeder sehnt, und des Gesetzes, dem niemand entgeht.
+Inspiriert von Gesprächen mit binationalen Paaren und verschiedenen Experten, hinterfragt die Kompanie mikro-kit unsere Vorstellungen von romantischer Liebe. In einem vielstimmigen Dokumentartheaterstück werden bürokratische Feuerproben, die dazu dienen, echte von falschen Paaren zu unterscheiden, in Perspektive gesetzt mit den Biographien der Schauspieler. Wer ist in der Position, über die Aufrichtigkeit unserer Gefühle zu urteilen?
+
+Infolge einer immer restriktiveren Migrationspolitik sind Zivilstandsbeamte in der Schweiz heutzutage dazu angehalten, die Intention heiratswilliger Paare zu überprüfen. Wer nicht aus der EU kommt, aber einen Schweizer oder eine Schweizerin heiraten will, steht unter dem Verdacht, durch die Ehe lediglich das geltende Ausländerrecht umgehen zu wollen. Um ihre Landsleute vor etwaigem „emotionalen Betrug“ oder einem Missbrauch ihrer Gefühle zu schützen, nehmen die Beamten die Paare und das Wesen ihrer Beziehung unter die Lupe.
+
+Was sind wir bereit, für das Leben zu geben, das wir uns erträumen? Um mit dem Menschen
+zusammenzuleben, den wir lieben?
+Luxus/Liebe zeigt unser Potential auf, dem Verwaltetwerden etwas entgegenzusetzen und für das zukämpfen, das uns wichtig ist.
+
+{% include vimeoPlayer.html id='205223196' %}
+
+**Es spielen:**  
+Manuela Beltran Marulanda  
+Charlotte Dumartheray  
+Moanda Daddy Kamono  
+Luis Alberto Rodriguez Martinez  
+
+**Text und Regie:** Magali Tosato  
+**Text und Dramaturgie:** Lydia Dimitrow  
+**Bühnenbild und Kostüme:** Franziska Keune  
+**Musik:** Hans Block  
+**Licht:** Christophe Glanzmann  
+**Regieassistenz:** Jean-Daniel Piguet  
+
+**Deutsche Übertitel:** Lydia Dimitrow  
+**Training d'Acteur (TAC):** Inez Cierna
+
+Premiere am 28.02. 2017 / Théâtre de Vidy-Lausanne  
+
+Sprache: Französisch, deutsche Übertitel vorhanden
+
+Fotos ©Loan Nguyen

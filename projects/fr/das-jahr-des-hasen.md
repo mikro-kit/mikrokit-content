@@ -1,0 +1,85 @@
+---
+title: Das Jahr des Hasen
+subtitle: nach Arto Paasilinna
+ref: pr-das-jahr-des-hasen
+magali_regie: true
+image-url: https://images.ctfassets.net/mhi86m0yrn9x/4oA83598iFsXVd76PCkkf2/7b6588c613ab6d02ed61e17074e99965/jahr_des_hasen.jpg
+quote: Eine Landstraße, ein Fluss, Bäume, Dickicht und eine ganz und gar unerwartete Begegnung. 
+speaker: Das Jahr des Hasen
+year: 2021
+location: Schaubude Berlin
+
+# --- Umbau 2026-12 (Lena): Datenmodell fuer Filter-/Hero-Funktion ---
+# language: Sprachfassung DIESER Seite (de/fr) -- nicht die Buehnensprache.
+language: fr
+# status: Zeitachse fuer den Filter. PLATZHALTER -- echte Zuordnung
+#   (past/current/upcoming) traegt Sadek/Magali spaeter nach.
+status: past # PLATZHALTER (aus Jahr 2021 abgeleitet)
+# scope: production | coproduction. Wo im Text eindeutig "Koproduktion"
+#   stand, als coproduction gesetzt, sonst production (PLATZHALTER).
+scope: coproduction # aus Fliesstext migriert
+# hero: Hero-Diashow wird zentral ueber _data/hero.yml gepflegt (siehe dort).
+
+---
+
+**Théâtre d'ombres avec des projections live, analogues et digitales, librement inspiré du roman éponyme d'Arto Paasilinna.**
+Du 3 au 5 décembre 2021 à la Schaubude Berlin
+
+{% include vimeoPlayer.html id='652685025' %}
+
+**3 décembre 2021** – 20h
+
+**4 décembre 2021** – 20h
+
+**5 décembre 2021** – 19h
+
+**Prix:** 16,50€, réduit 11,50€
+
+**Lieu:** Schaubude Berlin, Greifswalder Straße 81-84, 10405 Berlin
+
+**Réservations:** www.schaubude.berlin
+
+
+Qu'est-ce que cela fait d'être brusquement arraché à son quotidien? Suite à une rencontre fortuite, un homme et un lapin entament un voyage dont la destination d'abord claire se révèle toujours plus incertaine. 
+
+Ensemble, l'homme et le lapin explorent des paysages de lumière et de couleurs, des mondes changeants, des espaces inexplorés - et doivent finalement se demander si la liberté de l'un signifie aussi la liberté de l'autre.
+
+Avec "L'année du Lièvre", la compagnie mikro-kit et Alessandro Maggioni font naître sur scène un laboratoire dans lequel tout tourne autour de la force d'attraction d'une rencontre. Un théâtre d'ombres innovant, mêlant des découpages papier, des vidéos et des projections 3D analogues en direct, fait naître des images qui parlent de notre insatiable quête de liberté et nous interrogent sur les limites de notre engagement envers l'autre. 
+
+
+**Conception:** compagnie mikro-kit & Alessandro Maggioni 
+
+**Mise en scène:** Lydia Dimitrow & Magali Tosato 
+
+**Scénographie:** Alessandro Maggioni 
+
+**Musique:** Marco Bianchi 
+
+**Régie générale, création son et lumières:** Benjamin Dimitrow 
+
+**Costumes et collaboration à la scénographie:** Larissa Jenne 
+
+**Coaching d'animation:** Franziska Dittrich 
+
+**Documentation vidéo:** Alexander Hector
+
+**Support technique:** Daniel Huber
+
+**Chargée de production:** Christine Elbel 
+
+
+**Avec**
+
+Alessandro Maggioni et Magali Tosato
+
+**Coproduction** Schaubude Berlin
+
+**Avec le soutien de** #TakeAction Programm des Fonds DAKU	
+
+
+
+Première le 3 décembre 2021 / Schaubude Berlin
+
+Langue: allemand, en peu de mots
+
+Photos ©Zé de Paiva et Kathleen Kunath
