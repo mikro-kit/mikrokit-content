@@ -1,5 +1,5 @@
 ---
-title: Luxus/ Liebe POOLTEST-MARKER-7F3A
+title: Luxus/ Liebe
 subtitle: Stückentwicklung
 ref: pr-amour
 magali_regie: true
